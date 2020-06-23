@@ -3,11 +3,12 @@
 2. Use `/ss create <name>` and click on your sign.
 
 ## Editing a SudoSign
-1. Either:
+1. Ensure you have all the required permissions. If you are the owner/admin of the server, give yourself the permission: `sudosigns.*`.
+2. Next, either:
     1. Break the SudoSign and the selection menu will appear. Click [EDIT]. This looks like the below image:
     ![SudoSigns select menu](https://mylesmor.dev/sudosigns/selectmenu.jpg)
     2. Use `/ss edit [name]`. Either provide the name in the command or exclude it and click the relevant sign.
-2. The inventory-based Sign Editor will then open.
+3. The inventory-based Sign Editor will then open.
 
 ## Adding and removing commands
 1. Edit the sign using [these steps](#editing-a-sudosign).
