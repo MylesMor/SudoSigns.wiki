@@ -6,7 +6,7 @@
 | Permission                                | Corresponding Command |  Description                                                                                                                                                         |
 |-------------------------------------------|-------------------------|--------------------------------------------------------------------------------------------------------------------------------------------|
 | `sudosigns.create`                        | `/ss create <name>` | Allows the player to create a SudoSign. |
-| `sudosigns.edit`                          | `/ss edit [name]` |Allows the player to edit SudoSigns (however they will need further permissions listed below to be able to actually change commands/messages/permissions).
+| `sudosigns.edit`                          | `/ss edit [name]` |Allows the player to edit SudoSigns (however they will need further permissions listed [below](#editing-permissions) to be able to actually change commands/messages/permissions).
 | `sudosigns.view`                          | `/ss view [name]` |Allows the player to view details about a SudoSign, such as how many commands/permissions/messages are assigned to it.
 | `sudosigns.tp`                            | `/ss tp [name]` |Allows the player to teleport to a SudoSign.|
 | `sudosigns.delete`                        | `/ss delete [name]` |Allows the player to delete a SudoSign.|
