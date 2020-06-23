@@ -8,6 +8,8 @@ This plugin has a convenient inventory-based GUI which allows you to perform act
 * Adding either player or console commands to a sign
 * Adding messages which are shown to the player
 
+For in-depth details on the features of this plugin, go to the [Features](https://github.com/MylesMor/SudoSigns/wiki/Features) section.
+
 ## Installation
 1. Download the Spigot plugin [HERE](https://spigot.com/LINK).
 2. Place the JAR file inside your `./plugins` directory.
