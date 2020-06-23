@@ -5,9 +5,9 @@
 ## Editing a SudoSign
 1. Ensure you have all the required permissions. If you are the owner/admin of the server, give yourself the permission: `sudosigns.*`
 2. Next, either:
-    1. Break the SudoSign and the selection menu will appear. Click [EDIT]. This looks like the below image:
+    * Break the SudoSign and the selection menu will appear. Click [EDIT]. This looks like the below image:
     ![SudoSigns select menu](https://mylesmor.dev/sudosigns/selectmenu.jpg)
-    2. Use `/ss edit [name]`. Either provide the name in the command or exclude it and click the relevant sign.
+    * Use `/ss edit [name]`. Either provide the name in the command or exclude it and click the relevant sign.
 3. The inventory-based Sign Editor will then open.
 
 ## Adding and removing commands
@@ -15,9 +15,12 @@
 2. Click the command block.
 3. This page shows all the commands currently assigned to the sign.
 4. Click the writeable book at the bottom.
-5. Select either a player command (the player using the sign must have the correct permissions) or a console command.
+5. Select either:
+   * A player command (the player using the sign must have the correct permissions)
+   * A console command
+   * **DISCOURAGED**: A player command with permissions (the player is given OP for the duration of the command).
 6. Enter the command in chat.
-    1. Use the placeholder `%PLAYER%` to replace with the player who clicks the sign. E.g., `/tp %PLAYER% <other_player>`
+    * Use the placeholder `%PLAYER%` to replace with the player who clicks the sign. E.g., `/tp %PLAYER% <other_player>`
 7. You will now see your command listed as a book on the page.
 8. If you'd like to remove the command, click the relevant book.
 
