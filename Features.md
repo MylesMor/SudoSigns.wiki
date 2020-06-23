@@ -9,7 +9,7 @@
 * The player commands (with or without permissions) will first be executed the order that they've been added. Next the console commands will be executed in the order that they've been added.
 * To delete a command, click the book that corresponds to the command you'd like to delete.
 
-## Permissions to run a SudoSign
+## Permissions
 * You can assign any number of permissions that a player must have in order to execute a SudoSign's attached commands.
 * You can either add:
   * The default permission in the format `sudosigns.sign.<name_of_sign>` for a singular sign.
