@@ -3,7 +3,7 @@
 2. Use `/ss create <name>` and click on your sign.
 
 ## Editing a SudoSign
-1. Ensure you have all the required permissions. If you are the owner/admin of the server, give yourself the permission: `sudosigns.*`.
+1. Ensure you have all the required permissions. If you are the owner/admin of the server, give yourself the permission: `sudosigns.*`
 2. Next, either:
     1. Break the SudoSign and the selection menu will appear. Click [EDIT]. This looks like the below image:
     ![SudoSigns select menu](https://mylesmor.dev/sudosigns/selectmenu.jpg)
@@ -17,7 +17,8 @@
 4. Click the writeable book at the bottom.
 5. Select either a player command (the player using the sign must have the correct permissions) or a console command.
 6. Enter the command in chat.
-7. You will now see your command listed as a book in the page.
+    1. Use the placeholder `%PLAYER%` to replace with the player who clicks the sign. E.g., `/tp %PLAYER% <other_player>`
+7. You will now see your command listed as a book on the page.
 8. If you'd like to remove the command, click the relevant book.
 
 ## Adding and removing permissions
@@ -28,5 +29,15 @@
 5. Select either the default or custom permission.
     1. If default, the permission will be added straight away.
     2. If custom, enter the permission in chat.
-6. You will now see your command listed as a book in the page.
+6. You will now see your command listed as a book on the page.
 7. If you'd like to remove the permission, click the relevant book.
+
+## Adding and removing messages
+1. Edit the sign by following [these steps](#editing-a-sudosign).
+2. Click the birch sign in the menu.
+3. This page shows all the messages currently assigned to the sign.
+4. Click the writeable book at the bottom.
+5. Enter the message in chat.
+    1. This also supports colour codes with the `&` symbol.
+6. You will now see your message listed as a book on the page.
+7. If you'd like to remove the message, click the relevant book.
