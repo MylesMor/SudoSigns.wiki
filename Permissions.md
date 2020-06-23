@@ -1,4 +1,3 @@
-# Permissions
 **All of the commands are for admin/staff use only, average players should not have any permissions.** In particular, the `sudosigns.console` permission would allow players to execute any console command, so this is very important.
 
 ## Command Permissions
