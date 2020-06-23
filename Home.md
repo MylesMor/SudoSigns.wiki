@@ -1,0 +1,19 @@
+![SudoSigns logo](https://mylesmor.dev/sudosigns/logo.png)
+
+# SudoSigns
+A Spigot plugin used to run commands by interacting with a sign.
+This plugin has a convenient inventory-based GUI which allows you to perform actions on SudoSigns such as:
+* Renaming the SudoSign
+* Adding permissions that a player must have to run the sign's commands
+* Adding either player or console commands to a sign
+* Adding messages which are shown to the player
+
+## Installation
+1. Download the Spigot plugin [HERE](https://spigot.com/LINK).
+2. Place the JAR file inside your `./plugins` directory.
+3. Reload or restart the server.
+
+## Getting Started
+### Creating a SudoSign
+1. Place a sign down and write your own text on it.
+2. Use `/ss create <name>` and click on your sign.
