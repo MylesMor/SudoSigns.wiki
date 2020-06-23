@@ -1,6 +1,6 @@
 * [Home](https://github.com/MylesMor/SudoSigns/wiki/Home)
   * [Installation](https://github.com/MylesMor/SudoSigns/wiki/Home#installation)
-  * [Getting Started](https://github.com/MylesMor/SudoSigns/wiki/Home#getting-started)
+  * [Getting Started](https://github.com/MylesMor/SudoSigns/wiki/Getting-Started)
 * [Features](https://github.com/MylesMor/SudoSigns/wiki/Features)
 * [Commands](https://github.com/MylesMor/SudoSigns/wiki/Commands)
 * [Permissions](https://github.com/MylesMor/SudoSigns/wiki/Permissions)
