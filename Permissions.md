@@ -14,7 +14,7 @@
 | `sudosigns.run`                           | `/ss run [name]` | Allows a player to run a sign's commands remotely.
 | `sudosigns.list`                          | `/ss list` |Allows the player to see a list of all SudoSigns. These will be shown in the selection menu format as above (but only the commands which the player has permission for will be shown).
 | `sudosigns.near`                          | `/ss near [radius] |Allows the player to list nearby SudoSigns, again in the selection menu format as above.|
-| `sudosigns.console`                       | **DANGEROUS** Allows the player to create a SudoSign that can **_execute a console command_**. The player must also have the permission `sudosigns.edit` to do this.|
+| `sudosigns.reload`                        | `/ss reload` | Allows the player to reload the SudoSigns config.|
 
 ## Editing Permissions
 These permissions correspond to the sections in the editing menu, and therefore all of the below permissions rely on the player having `sudosigns.edit`.
