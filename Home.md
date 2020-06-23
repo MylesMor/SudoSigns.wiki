@@ -16,6 +16,4 @@ For in-depth details on the features of this plugin, go to the [Features](https:
 3. Reload or restart the server.
 
 ## Getting Started
-### Creating a SudoSign
-1. Place a sign down and write your own text on it.
-2. Use `/ss create <name>` and click on your sign.
+Visit the [Getting Started](https://github.com/MylesMor/SudoSigns/wiki/Getting-Started) page to find out how to setup your first SudoSign!
