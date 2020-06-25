@@ -17,3 +17,16 @@ However, if you do decide to edit this, use `/ss reload` in-game. This will eith
 An example of how the `signs.yml` file might look with 1 sign is provided below:
 
 ![Config example](https://mylesmor.dev/sudosigns/config.jpg)
+
+This sign has:
+* The text specified under the text key (with colour codes).
+* No specific permissions required to run the sign.
+* One message: `&2Teleporting to spawn...`
+* One player command:
+    * `/warp spawn`
+    * Since it's a player command, the player running the sign must have the permission for the command (in this case `essentials.warp`).
+* No OP commands
+    * This is good, there should ideally be no commands of this type. Use console commands instead where possible and **only use these if the action cannot be achieved using the other types of commands**.
+    * Due to this, the OP commands section doesn't appear in the config unless one is added in-game.
+* No console commands
+    
