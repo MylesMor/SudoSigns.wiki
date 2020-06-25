@@ -26,8 +26,8 @@ This sign has:
 * One player command:
     * `/warp spawn`
     * Since it's a player command, the player running the sign must have the permission for the command (in this case `essentials.warp`).
+* No console commands
 * No OP commands
     * This is good, there should ideally be no commands of this type. Use console commands instead where possible and **only use these if the action cannot be achieved using the other types of commands**.
     * Due to this, the OP commands section doesn't appear in the config unless one is added in-game.
-* No console commands
     
