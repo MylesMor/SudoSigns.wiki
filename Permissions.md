@@ -16,6 +16,8 @@
 | `sudosigns.near`                          | `/ss near [radius] |Allows the player to list nearby SudoSigns, again in the selection menu format as above.|
 | `sudosigns.reload`                        | `/ss reload` | Allows the player to reload the SudoSigns config.|
 | `sudosigns.purge`                         | `/ss purge [name]` | Allows the player to remove an invalid entry from the config.|
+| `sudosigns.fix`                           | `/ss fix [name]` | Allows the player to fix an invalid entry by automatically replacing the sign in the correct position.|
+
 
 
 ## Editing Permissions
