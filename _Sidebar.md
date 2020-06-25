@@ -5,3 +5,5 @@
 * [Configuration](https://github.com/MylesMor/SudoSigns/wiki/Configuration)
 * [Commands](https://github.com/MylesMor/SudoSigns/wiki/Commands)
 * [Permissions](https://github.com/MylesMor/SudoSigns/wiki/Permissions)
+  * [Command Permissions](https://github.com/MylesMor/SudoSigns/wiki/Permissions#command-permissions)
+  * [Editor Permissions](https://github.com/MylesMor/SudoSigns/wiki/Permissions#editing-permissions)
