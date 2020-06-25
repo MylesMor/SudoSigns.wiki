@@ -7,7 +7,11 @@ However, if you do decide to edit this, use `/ss reload` in-game. This will eith
 
 ## Errors
 * If the whole file is invalid due to a YML syntax error, a message will be displayed stating that `There was an error with the SudoSigns Config!`. This should be fixed before the next server reload/restart.
-* If an individual sign is invalid (often caused by a wrong location or a sign is no longer present on that block), it will say `Config successfully reloaded! Found 2 invalid sign(s):` followed by a list of the invalid signs. This should be fixed by either typing `/ss purge <name>` or clicking the text, or by placing a sign in the position where the config suggests that there should be one.
+* If an individual sign is invalid (often caused by a wrong location or a sign is no longer present on that block), it will say `Config successfully reloaded! Found 2 invalid sign(s):` followed by a list of the invalid signs. This can be fixed using one of two methods:
+    * **FIXING THE SIGN** To do this, run `/ss fix <name>` or click [FIX] on the reload message. This will attempt to replace the sign in the correct position (with the previous sign text/messages/commands/permissions), so that it will work normally again.
+    * **PURGING THE SIGN** To do this, run `/ss purge <name>` or click [PURGE] on the reload message. This will remove the sign's entry from `signs.yml` 
+      and it can no longer be recovered.
+
 
 ## Example
 An example of how the `signs.yml` file might look with 1 sign is provided below:
