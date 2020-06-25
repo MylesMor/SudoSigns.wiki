@@ -10,8 +10,8 @@ However, if you do decide to edit this, use `/ss reload` in-game. This will eith
 
 
 * If an individual sign is invalid (often caused by a wrong location or a sign is no longer present on that block), it will say `Config successfully reloaded! Found 2 invalid sign(s):` followed by a list of the invalid signs. This can be fixed using one of two methods:
-    * **FIXING THE SIGN**: To do this, run `/ss fix <name>` or click [FIX] on the reload message. This will attempt to replace the sign in the correct position (with the previous sign text/messages/commands/permissions), so that it will work normally again.
-    * **PURGING THE SIGN**: To do this, run `/ss purge <name>` or click [PURGE] on the reload message. This will remove the sign's entry from `signs.yml` 
+    * **FIXING THE SIGN**: To do this, run `/ss fix <name>` or click **[FIX]** on the reload message. This will attempt to replace the sign in the correct position (with the previous sign text/messages/commands/permissions), so that it will work normally again.
+    * **PURGING THE SIGN**: To do this, run `/ss purge <name>` or click **[PURGE]** on the reload message. This will remove the sign's entry from `signs.yml` 
       and it can no longer be recovered.
 
 
