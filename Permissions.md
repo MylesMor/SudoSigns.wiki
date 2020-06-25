@@ -30,7 +30,7 @@ If a player didn't have `sudosigns.command.view`, then the `Commands` section of
 | `sudosigns.rename`                        | Allows the player to rename a SudoSign.|
 | `sudosigns.command.view`                  | Allows the player to view commands assigned to the SudoSign.|
 | `sudosigns.command.add`                   | Allows the player to add player commands (without permissions) to the SudoSign.|
-| `sudosigns.commands.console`              | **DANGEROUS** Allows the player to add console/operator commands to the SudoSign.|
+| `sudosigns.command.console`              | **DANGEROUS** Allows the player to add console/operator commands to the SudoSign.|
 | `sudosigns.command.delete`                | Allows the player to delete commands from the SudoSign.|
 | `sudosigns.permission.view`               | Allows the player to view permissions required to run the SudoSign.|
 | `sudosigns.permission.add`                | Allows the player to add permissions required to run the SudoSign. |
