@@ -19,6 +19,7 @@ An example of how the `signs.yml` file might look with 1 sign is provided below:
 ![Config example](https://mylesmor.dev/sudosigns/config.jpg)
 
 This sign has:
+* The name: `hub`.
 * The text specified under the text key (with colour codes).
 * No specific permissions required to run the sign.
 * One message: `&2Teleporting to spawn...`
