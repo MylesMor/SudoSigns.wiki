@@ -27,14 +27,3 @@ the `sudosigns.console` permission would allow players to execute **_any console
 | Reload   | `/ss reload`                                | Reloads the SudoSigns config. | `sudosigns.reload`|
 | Purge    | `/ss purge [name]`                          | Removes a specified invalid entry from the config (leave name blank to purge all invalid entries). | `sudosigns.purge`|
 | Fix     | `/ss fix [name]                             | Fixes a specified invalid entry by automatically replacing the sign in the correct position (leave name blank to fix all invalid entries).
-
-
-## Adding and removing commands
-1. Edit the sign using the steps linked [here](wikipage).
-2. Click the command block.
-3. This page shows all the commands currently assigned to the sign.
-4. Click the writeable book at the bottom.
-5. Select either a player command (the player using the sign must have the correct permissions) or a console command.
-6. Enter the command in chat.
-7. You will now see your command listed as a book on the page.
-8. If you'd like to remove the command, click the relevant book.
