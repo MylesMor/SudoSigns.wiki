@@ -20,4 +20,4 @@ the `sudosigns.console` permission would allow players to execute **_any console
 | Near     | `/ss near [radius]`                        | Lists SudoSigns within a specified radius (default 5 blocks).       | `sudosigns.near`   |
 | Reload   | `/ss reload`                                | Reloads the SudoSigns config. | `sudosigns.reload`|
 | Purge    | `/ss purge [name]`                          | Removes a specified invalid entry from the config (leave name blank to purge all invalid entries). | `sudosigns.purge`|
-| Fix     | `/ss fix [name]`                             | Fixes a specified invalid entry by automatically replacing the sign in the correct position (leave name blank to fix all invalid entries).
+| Fix     | `/ss fix [name]`                             | Fixes a specified invalid entry by automatically replacing the sign in the correct position (leave name blank to fix all invalid entries). | `sudosigns.fix`|
