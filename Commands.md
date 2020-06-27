@@ -1,9 +1,3 @@
-## Important information 
-* A _player command_ is executed by the player and the player must, therefore, have the correct permissions.
-* A _player command with permissions_ is executed as the player (but the player is given OP for the duration of the command). **This is discouraged for security reasons, please use a console command where possible.**.
-* A _console command_ is executed by the console and doesn't require the player to have the relevant permission.
-* Player commands will always execute before console commands.
-
 ## Commands list
 The following table lists all of the commands and permissions associated with each one.
 * <> indicates a required argument.
