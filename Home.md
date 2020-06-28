@@ -11,6 +11,9 @@ This allows you to perform actions on SudoSigns such as:
 
 For in-depth details on the features of this plugin, go to the [Features](https://github.com/MylesMor/SudoSigns/wiki/Features) section.
 
+![SudoSigns example](https://mylesmor.dev/sudosigns/example.gif)
+
+
 ## Installation
 1. Download the Spigot plugin [HERE](https://spigot.com/LINK).
 2. Place the JAR file inside your `./plugins` directory.
@@ -27,6 +30,3 @@ In your issue report, please include as much information as possible including:
 * The plugin version (indicated by the number in the JAR file)
 * Any errors in the console (please copy these in full)
 * The steps to reproduce the issue
-
-![SudoSigns example](https://mylesmor.dev/sudosigns/example.gif)
-
