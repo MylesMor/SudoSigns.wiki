@@ -27,3 +27,6 @@ In your issue report, please include as much information as possible including:
 * The plugin version (indicated by the number in the JAR file)
 * Any errors in the console (please copy these in full)
 * The steps to reproduce the issue
+
+![SudoSigns example](https://mylesmor.dev/sudosigns/example.gif)
+
