@@ -23,4 +23,9 @@
 * The messages will be shown in the order that they were added.
 * To delete a message, click the book that corresponds to the message you'd like to delete.
 
+## Edit Sign Text
+* You can edit the sign's text line-by-line by clicking on the writable book in the SudoSigns GUI and following the instructions in the chat.
 
+## Sign Price
+* **Requires Vault and Vault-enabled economy plugin.**
+* You can set a sign's price by clicking the golden nugget in the SudoSigns GUI and following the instructions in the chat.
