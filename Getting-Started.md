@@ -18,11 +18,10 @@
 5. Select either:
    * A player command (the player using the sign must have the correct permissions)
    * A console command
-   * **DISCOURAGED**: A player command with permissions (the player is given OP for the duration of the command).
 6. Enter the command in chat.
     * Use the placeholder `%PLAYER%` to replace with the player who clicks the sign. E.g., `/tp %PLAYER% <other_player>`
 7. You will now see your command listed as a book on the page.
-8. If you'd like to remove the command, click the relevant book.
+8. If you'd like edit the delay before the command executes, or delete the command, click the relevant book.
 
 ## Adding and removing permissions
 1. Edit the sign by following [these steps](#editing-a-sudosign).
@@ -43,4 +42,4 @@
 5. Enter the message in chat.
     1. This also supports colour codes with the `&` symbol.
 6. You will now see your message listed as a book on the page.
-7. If you'd like to remove the message, click the relevant book.
+7. If you'd like edit the delay before the message executes, or delete the message, click the relevant book.
