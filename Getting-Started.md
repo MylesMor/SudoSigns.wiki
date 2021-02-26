@@ -21,7 +21,7 @@
 6. Enter the command in chat.
     * Use the placeholder `%PLAYER%` to replace with the player who clicks the sign. E.g., `/tp %PLAYER% <other_player>`
 7. You will now see your command listed as a book on the page.
-8. If you'd like edit the delay before the command executes, or delete the command, click the relevant book.
+8. If you'd like edit the delay before the command executes, or delete the command, click the relevant book and following the instructions in chat.
 
 ## Adding and removing permissions
 1. Edit the sign by following [these steps](#editing-a-sudosign).
@@ -42,4 +42,11 @@
 5. Enter the message in chat.
     1. This also supports colour codes with the `&` symbol.
 6. You will now see your message listed as a book on the page.
-7. If you'd like edit the delay before the message executes, or delete the message, click the relevant book.
+7. If you'd like edit the delay before the message executes, or delete the message, click the relevant book and follow the instructions in chat.
+
+## Setting a price
+1. **Requires Vault and Vault-compatible economy plugin.**
+2. Edit the sign by following [these steps](#editing-a-sudosign).
+3. Click the golden nugget.
+4. Write your new price in the chat.
+5. The players will get charged the price you set when they use the sign. If they don't have enough money, they won't be able to run it.
