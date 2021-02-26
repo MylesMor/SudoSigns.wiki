@@ -29,7 +29,7 @@ If a player didn't have `sudosigns.command.view`, then the `Commands` section of
 |-------------------------------------------|-----------------------------------|
 | `sudosigns.rename`                        | Allows the player to rename a SudoSign.|
 | `sudosigns.text.edit`                     | Allows the player to edit the text on a SudoSign.|
-| `sudosigns.price.view`                    | Allows the player to view the price to execute the SudoSign.|
+| `sudosigns.price.view`                    | Allows the player to view the price to execute the SudoSign (only in the editing menu).|
 | `sudosigns.price.set`                     | Allows the player to set the price to execute the SudoSign.|
 | `sudosigns.command.view`                  | Allows the player to view commands assigned to the SudoSign.|
 | `sudosigns.command.add`                   | Allows the player to add player commands (without permissions) to the SudoSign.|
