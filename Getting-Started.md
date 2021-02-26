@@ -45,8 +45,8 @@
 7. If you'd like edit the delay before the message executes, or delete the message, click the relevant book and follow the instructions in chat.
 
 ## Setting a price
-1. **Requires Vault and Vault-compatible economy plugin.**
-2. Edit the sign by following [these steps](#editing-a-sudosign).
-3. Click the golden nugget.
-4. Write your new price in the chat.
-5. The players will get charged the price you set when they use the sign. If they don't have enough money, they won't be able to run it.
+**Requires Vault and Vault-compatible economy plugin.**
+1. Edit the sign by following [these steps](#editing-a-sudosign).
+2. Click the golden nugget.
+3. Write your new price in the chat.
+4. The players will get charged the price you set when they use the sign. If they don't have enough money, they won't be able to run it.
