@@ -28,9 +28,13 @@ If a player didn't have `sudosigns.command.view`, then the `Commands` section of
 | Permission                                |  Description                                                                                                                                                        
 |-------------------------------------------|-----------------------------------|
 | `sudosigns.rename`                        | Allows the player to rename a SudoSign.|
+| `sudosigns.text.edit`                     | Allows the player to edit the text on a SudoSign.|
+| `sudosigns.price.view`                    | Allows the player to view the price to execute the SudoSign.|
+| `sudosigns.price.set`                     | Allows the player to set the price to execute the SudoSign.|
 | `sudosigns.command.view`                  | Allows the player to view commands assigned to the SudoSign.|
 | `sudosigns.command.add`                   | Allows the player to add player commands (without permissions) to the SudoSign.|
-| `sudosigns.command.console`              | **DANGEROUS** Allows the player to add console/operator commands to the SudoSign.|
+| `sudosigns.command.console`               | **DANGEROUS** Allows the player to add console/operator commands to the SudoSign.|
+| `sudosigns.command.options`               | Allows the player to set the delay on commands.|
 | `sudosigns.command.delete`                | Allows the player to delete commands from the SudoSign.|
 | `sudosigns.permission.view`               | Allows the player to view permissions required to run the SudoSign.|
 | `sudosigns.permission.add`                | Allows the player to add permissions required to run the SudoSign. |
@@ -38,4 +42,5 @@ If a player didn't have `sudosigns.command.view`, then the `Commands` section of
 | `sudosigns.message.view`               | Allows the player to view messages that will be displayed to the player when the SudoSign is run.|
 | `sudosigns.message.add`                | Allows the player to add messages that will be displayed to the player when the SudoSign is run. |
 | `sudosigns.message.delete`             | Allows the player to add delete messages that will be displayed to the player when the SudoSign is run.|
+
 
