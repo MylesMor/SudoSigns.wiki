@@ -5,6 +5,8 @@ It is not recommended to edit this file directly in case you may a mistake, as t
 
 However, if you do decide to edit this, use `/ss reload` in-game. This will either tell you if the whole configuration file is invalid or display which signs have an invalid configuration so that they can be purged or fixed (more information on this below).
 
+**DO NOT TOUCH THE `VERSION: X.X.X` ENTRY.**
+
 ## Errors
 * If the whole file is invalid due to a YML syntax error, a message will be displayed stating that `There was an error with the SudoSigns Config!`. This should be fixed before the next server reload/restart.
 
@@ -18,18 +20,19 @@ However, if you do decide to edit this, use `/ss reload` in-game. This will eith
 ## Example
 An example of how the `signs.yml` file might look with 1 sign is provided below:
 
-![Config example](https://mylesmor.dev/sudosigns/config.jpg)
+![Config example](https://i.imgur.com/xuh9EsZ.png)
 
 This sign has:
 * The name: `hub`.
 * The text specified under the text key (with colour codes).
+* The cost of 5 currency (**Vault + Vault-compatible economy plugin required**)
+* The exact location and rotation of the sign.
+* The sign's material.
 * No specific permissions required to run the sign.
-* One message: `&2Teleporting to spawn...`
-* One player command:
-    * `/warp spawn`
+* One message: `&2Teleporting to spawn...` with a delay of 3000 milliseconds (which is 3 seconds).
+* One player command with a delay of 3000 milliseconds (3 seconds):
+    * `/warp hub`
     * Since it's a player command, the player running the sign must have the permission for the command (in this case `essentials.warp`).
 * No console commands
-* No OP commands
-    * This is good, there should ideally be no commands of this type. Use console commands instead where possible and **only use these if the action cannot be achieved using the other types of commands**.
-    * Due to this, the OP commands section doesn't appear in the config unless one is added in-game.
+* **VERSION - DO NOT TOUCH**
     
